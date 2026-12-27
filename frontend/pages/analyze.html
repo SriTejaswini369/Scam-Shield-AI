@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Analyze Job | Scam Shield AI</title>
+
+    <link rel="stylesheet" href="../css/analyze.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <a href="dashboard.html" class="back-link">← Back to Dashboard</a>
+
+            <h1>🔍 Job & Internship Analysis</h1>
+
+            <p>Analyze job opportunities using AI and detect suspicious patterns.</p>
+        </header>
+
+
+        <!-- ================================= -->
+        <!-- FILE UPLOAD SECTION -->
+        <!-- ================================= -->
+
+        <section class="upload-section">
+
+            <h2>📁 Upload Job / Internship Document</h2>
+
+            <p>
+                Upload a job advertisement, internship offer,
+                or recruitment document for AI analysis.
+            </p>
+
+            <div class="form-group">
+
+                <label for="jobFile">Choose a File</label>
+
+                <input
+                    type="file"
+                    id="jobFile"
+                    accept=".pdf,.docx,.txt"
+                >
+
+                <small>
+                    Supported formats: PDF, DOCX and TXT.
+                    Maximum size: 10 MB.
+                </small>
+
+            </div>
+
+            <p id="fileName"></p>
+
+            <button type="button" id="uploadButton">
+                Upload and Extract Text
+            </button>
+
+            <p id="uploadMessage"></p>
+
+            <div id="extractedSection" style="display:none;">
+
+                <h3>Extracted Job Description</h3>
+
+                <textarea
+                    id="extractedText"
+                    rows="10"
+                    placeholder="Extracted text will appear here..."
+                ></textarea>
+
+                <button type="button" id="useExtractedText">
+                    Use This Text for Analysis
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <hr>
+
+
+        <!-- ================================= -->
+        <!-- MANUAL ANALYSIS FORM -->
+        <!-- ================================= -->
+
+        <h2>📝 Enter Job Details Manually</h2>
+
+        <form id="analyzeForm">
+
+            <div class="form-group">
+
+                <label for="jobTitle">Job / Internship Title *</label>
+
+                <input
+                    type="text"
+                    id="jobTitle"
+                    placeholder="Example: Python Developer Intern"
+                    required
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="companyName">Company Name *</label>
+
+                <input
+                    type="text"
+                    id="companyName"
+                    placeholder="Enter company name"
+                    required
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="jobLocation">Job Location</label>
+
+                <input
+                    type="text"
+                    id="jobLocation"
+                    placeholder="Example: Hyderabad / Remote"
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="salary">Salary / Stipend Offered</label>
+
+                <input
+                    type="text"
+                    id="salary"
+                    placeholder="Example: ₹30,000 per month"
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="employmentType">Employment Type</label>
+
+                <select id="employmentType">
+
+                    <option value="">Select employment type</option>
+
+                    <option>Internship</option>
+
+                    <option>Full-time</option>
+
+                    <option>Part-time</option>
+
+                    <option>Work From Home</option>
+
+                    <option>Contract</option>
+
+                </select>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="jobURL">Application Website / URL</label>
+
+                <input
+                    type="url"
+                    id="jobURL"
+                    placeholder="https://example.com"
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="jobDescription">Job Description *</label>
+
+                <textarea
+                    id="jobDescription"
+                    rows="7"
+                    placeholder="Paste the complete job or internship description here..."
+                    required
+                ></textarea>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>
+                    Does the company request registration or training fees? *
+                </label>
+
+                <select id="feeRequested" required>
+
+                    <option value="">Select an option</option>
+
+                    <option value="yes">Yes</option>
+
+                    <option value="no">No</option>
+
+                    <option value="unknown">Not sure</option>
+
+                </select>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>
+                    Does the company ask you to pay money to get the job? *
+                </label>
+
+                <select id="paymentRequested" required>
+
+                    <option value="">Select an option</option>
+
+                    <option value="yes">Yes</option>
+
+                    <option value="no">No</option>
+
+                    <option value="unknown">Not sure</option>
+
+                </select>
+
+            </div>
+
+
+            <button type="submit" id="analyzeButton">
+                Analyze Opportunity
+            </button>
+
+            <p id="message"></p>
+
+        </form>
+
+
+        <!-- ================================= -->
+        <!-- ANALYSIS RESULT -->
+        <!-- ================================= -->
+
+        <div
+            id="resultSection"
+            class="result-section"
+            style="display:none;"
+        >
+
+            <h2>Analysis Result</h2>
+
+            <div id="resultContent"></div>
+
+        </div>
+
+    </div>
+
+
+    <script src="../js/analyze.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Scam Shield AI</title>
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <h2>🛡️ Scam Shield <span>AI</span></h2>
+
+        <nav>
+            <a href="dashboard.html" class="active">🏠 Dashboard</a>
+            <a href="analyze.html">🔍 Analyze Job</a>
+            <a href="verify-company.html">🏢 Verify Company</a>
+            <a href="history.html">📋 Analysis History</a>
+            <a href="settings.html">⚙️ Settings</a>
+        </nav>
+
+        <button class="logout-btn" onclick="logout()">Logout</button>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>Dashboard</h1>
+                <p>Monitor job and internship safety with AI.</p>
+            </div>
+
+            <div class="profile">
+                👤 <span id="userName">Loading...</span>
+            </div>
+        </header>
+
+        <section class="welcome-card">
+            <h2 id="welcomeMessage">Welcome!</h2>
+            <p>Stay safe while exploring job and internship opportunities.</p>
+            <a href="analyze.html" class="primary-btn">+ Analyze a Job</a>
+        </section>
+
+        <section class="stats-section">
+            <div class="stat-card">
+                <h3>Total Analyzed</h3>
+                <p id="totalAnalyzed">0</p>
+            </div>
+
+            <div class="stat-card low">
+                <h3>Low Risk</h3>
+                <p id="lowRisk">0</p>
+            </div>
+
+            <div class="stat-card medium">
+                <h3>Needs Verification</h3>
+                <p id="mediumRisk">0</p>
+            </div>
+
+            <div class="stat-card high">
+                <h3>High Risk</h3>
+                <p id="highRisk">0</p>
+            </div>
+        </section>
+
+        <section class="quick-section">
+            <h2>Quick Actions</h2>
+
+            <div class="action-grid">
+                <a href="analyze.html" class="action-card">
+                    <h3>🔍 Analyze Job</h3>
+                    <p>Check whether a job or internship offer looks suspicious.</p>
+                </a>
+
+                <a href="verify-company.html" class="action-card">
+                    <h3>🏢 Verify Company</h3>
+                    <p>Review available company information.</p>
+                </a>
+
+                <a href="history.html" class="action-card">
+                    <h3>📋 Analysis History</h3>
+                    <p>View your previous job analysis reports.</p>
+                </a>
+            </div>
+        </section>
+
+        <footer>
+            <p>Scam Shield AI | Think Before You Pay. Verify Before You Apply.</p>
+        </footer>
+
+    </main>
+
+    <script src="../js/dashboard.js"></script>
+
+</body>
+</html>

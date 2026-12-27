@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(120deg, #edf4ff, #ffffff);
+}
+
+.auth-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 430px;
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.08);
+}
+
+.logo {
+    text-align: center;
+    font-size: 23px;
+    font-weight: bold;
+    color: #172b4d;
+    margin-bottom: 30px;
+}
+
+.logo span {
+    color: #2878f0;
+}
+
+.auth-card h1 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #78849a;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+form input {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 20px;
+    border: 1px solid #dce2eb;
+    border-radius: 7px;
+    outline: none;
+    font-size: 14px;
+}
+
+form input:focus {
+    border-color: #2878f0;
+}
+
+form button {
+    width: 100%;
+    padding: 14px;
+    background: #2878f0;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #145bc5;
+}
+
+.bottom-text {
+    text-align: center;
+    margin-top: 25px;
+    color: #78849a;
+}
+
+.bottom-text a,
+.home-link {
+    color: #2878f0;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.home-link {
+    display: block;
+    text-align: center;
+    margin-top: 25px;
+}
+
+#message {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 14px;
+}

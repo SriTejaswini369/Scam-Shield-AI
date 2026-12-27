@@ -1,0 +1,316 @@
+/* GLOBAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f6fc;
+    color: #26384f;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: #142b49;
+    color: white;
+    padding: 28px 17px;
+    display: flex;
+    flex-direction: column;
+    z-index: 1000;
+    overflow-y: auto;
+}
+
+.sidebar-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 8px;
+    margin-bottom: 45px;
+}
+
+.brand-icon {
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    background: #3278cf;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.sidebar-brand h2 {
+    font-size: 17px;
+    color: white;
+    margin-bottom: 4px;
+}
+
+.sidebar-brand span {
+    font-size: 11px;
+    color: #aebfd5;
+}
+
+.menu-label {
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    color: #91a7c1;
+    padding: 0 12px;
+    margin-bottom: 14px;
+}
+
+/* NAVIGATION - IMPORTANT */
+.sidebar-nav {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch;
+    gap: 9px;
+    width: 100%;
+}
+
+.sidebar-nav a,
+.logout-link {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center;
+    gap: 13px;
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 14px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #d5dfec;
+    font-size: 14px;
+    font-weight: 500;
+    white-space: nowrap;
+    transition: all 0.25s ease;
+}
+
+.nav-icon {
+    width: 25px;
+    min-width: 25px;
+    text-align: center;
+    font-size: 20px;
+    display: inline-block;
+}
+
+/* HOVER */
+.sidebar-nav a:hover,
+.logout-link:hover {
+    background: #263f60;
+    color: white;
+    transform: translateX(3px);
+}
+
+/* ACTIVE */
+.sidebar-nav a.active {
+    background: #3278cf;
+    color: white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+/* BOTTOM */
+.sidebar-bottom {
+    margin-top: auto;
+}
+
+.sidebar-divider {
+    height: 1px;
+    background: #344b67;
+    margin: 15px 5px;
+}
+
+.logout-link {
+    color: #ffb8b8;
+}
+
+.logout-link:hover {
+    background: rgba(255,80,80,0.12);
+}
+
+.sidebar-footer {
+    margin: 30px 8px 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.sidebar-footer span {
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    color: #8ca7c8;
+}
+
+.sidebar-footer small {
+    font-size: 11px;
+    color: #7189a7;
+}
+
+/* MAIN CONTENT */
+.main-content {
+    margin-left: 250px;
+    padding: 35px 40px;
+    min-height: 100vh;
+}
+
+header {
+    margin-bottom: 28px;
+}
+
+header h1 {
+    font-size: 30px;
+    color: #193653;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #78869a;
+    font-size: 15px;
+}
+
+/* SETTINGS CARDS */
+.settings-card {
+    background: white;
+    max-width: 745px;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(30,50,80,0.05);
+}
+
+.settings-card h2 {
+    color: #193653;
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.settings-card > p {
+    color: #7c899d;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+/* FORMS */
+.settings-card form {
+    display: flex;
+    flex-direction: column;
+}
+
+.settings-card label {
+    font-size: 15px;
+    font-weight: 600;
+    color: #34465e;
+    margin-bottom: 9px;
+}
+
+.settings-card input {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 20px;
+    border: 1px solid #dce2e9;
+    border-radius: 9px;
+    outline: none;
+    font-size: 14px;
+    background: white;
+}
+
+.settings-card input:focus {
+    border-color: #3278cf;
+    box-shadow: 0 0 0 3px rgba(50,120,207,0.10);
+}
+
+.settings-card input[readonly] {
+    background: #edf1f7;
+    cursor: not-allowed;
+}
+
+/* BUTTONS */
+.settings-card button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 9px;
+    background: #2868b5;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.settings-card button:hover {
+    background: #19559d;
+}
+
+.settings-card button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* MESSAGES */
+.message {
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+/* FOOTER */
+footer {
+    max-width: 745px;
+    text-align: center;
+    padding: 12px;
+    color: #8994a5;
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+    .sidebar {
+        width: 75px;
+        padding: 20px 10px;
+    }
+
+    .sidebar-brand {
+        justify-content: center;
+        padding: 0;
+    }
+
+    .sidebar-brand h2,
+    .sidebar-brand span,
+    .menu-label,
+    .sidebar-nav a span:not(.nav-icon),
+    .logout-link span:not(.nav-icon),
+    .sidebar-footer {
+        display: none;
+    }
+
+    .sidebar-nav a,
+    .logout-link {
+        justify-content: center;
+        padding: 14px 5px;
+    }
+
+    .main-content {
+        margin-left: 75px;
+        padding: 25px 15px;
+    }
+
+    .settings-card {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+}

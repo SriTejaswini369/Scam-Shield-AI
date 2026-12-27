@@ -1,0 +1,31 @@
+text,label
+"Congratulations student! Pay 1500 registration fee to secure your internship immediately. No interview required.",fraudulent
+"Work from home and earn 50000 per month without experience. Pay a refundable joining deposit today.",fraudulent
+"Your internship certificate will be issued after you pay the mandatory training fee.",fraudulent
+"Send your bank account details and OTP to receive your internship salary.",fraudulent
+"Guaranteed job placement after paying an advance placement fee to our recruiter.",fraudulent
+"Earn 5000 daily by completing simple online tasks. Deposit money to unlock higher-paying tasks.",fraudulent
+"Limited internship seats available. Transfer the application fee to a personal UPI account.",fraudulent
+"Get a guaranteed government job without an examination by paying a processing fee.",fraudulent
+"Recruitment team requests payment for mandatory security deposit before joining.",fraudulent
+"Work from home internship offering unusually high income with no interview and upfront payment.",fraudulent
+"Apply for our software development internship. Selection is based on technical assessment and interview.",legitimate
+"Students can apply for this unpaid internship through our official company careers portal.",legitimate
+"Selected interns will receive a monthly stipend after completing assigned project work.",legitimate
+"Applicants must submit their resume and attend an online technical interview.",legitimate
+"Join our internship program to learn web development under experienced mentors. No application fee is required.",legitimate
+"Internship applications are accepted through the official university placement portal.",legitimate
+"Candidates will receive an offer letter after successfully completing the selection process.",legitimate
+"Remote internship with flexible working hours, project-based learning and a monthly stipend.",legitimate
+"Students can apply for the summer internship by submitting their academic details and resume.",legitimate
+"Our company provides a structured internship program with mentorship and performance evaluation.",legitimate
+"An internship advertisement requests a registration fee but does not clearly identify the company.",suspicious
+"The recruiter promises a high salary but provides no detailed job description.",suspicious
+"The internship offer uses a personal email address instead of a verifiable company email.",suspicious
+"The recruiter asks candidates to contact an unknown WhatsApp number for selection details.",suspicious
+"The job posting claims guaranteed placement but does not explain the selection process.",suspicious
+"The company name is provided but its official website and business details cannot be verified.",suspicious
+"The internship requires payment for training but does not explain the course or refund policy.",suspicious
+"The recruiter pressures students to accept the offer immediately without giving time to verify it.",suspicious
+"The advertisement promises unusually high earnings for very simple work, with few details.",suspicious
+"The internship description contains vague responsibilities and no information about the supervisor.",suspicious

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Verification | Scam Shield AI</title>
+    <link rel="stylesheet" href="../css/verify-company.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="logo">Scam Shield <span>AI</span></div>
+
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="analyze.html">Analyze Job</a>
+        <a href="history.html">History</a>
+        <a href="verify-company.html" class="active">Verify Company</a>
+        <button id="logoutButton">Logout</button>
+    </nav>
+</header>
+
+<main class="container">
+
+    <section class="heading">
+        <p class="subtitle">COMPANY SAFETY CHECK</p>
+        <h1>Verify a Company</h1>
+        <p>Check company details and identify potential recruitment warning signs.</p>
+    </section>
+
+    <section class="verification-card">
+
+        <h2>Company Information</h2>
+
+        <form id="verifyForm">
+
+            <label for="companyName">Company Name *</label>
+            <input type="text" id="companyName"
+                   placeholder="Enter company name" required>
+
+            <label for="website">Company Website</label>
+            <input type="url" id="website"
+                   placeholder="https://www.example.com">
+
+            <label for="email">Recruitment Email</label>
+            <input type="email" id="email"
+                   placeholder="Enter recruiter email">
+
+            <label for="jobOffer">Job Offer Details</label>
+            <textarea id="jobOffer"
+                      placeholder="Enter job offer details, salary, fees, payment requests, etc."
+                      rows="5"></textarea>
+
+            <button type="submit" id="verifyButton">
+                Verify Company
+            </button>
+
+        </form>
+
+    </section>
+
+    <section id="resultSection" class="result-section" hidden>
+
+        <h2>Verification Results</h2>
+
+        <div id="resultContent"></div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Scam Shield AI. Stay Safe. Stay Informed.</p>
+</footer>
+
+<script src="../js/verify-company.js"></script>
+
+</body>
+</html>

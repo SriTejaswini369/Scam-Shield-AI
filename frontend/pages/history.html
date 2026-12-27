@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Analysis History | Scam Shield AI</title>
+
+    <link rel="stylesheet" href="../css/history.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">Scam Shield <span>AI</span></div>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="analyze.html">Analyze Job</a>
+            <a href="history.html" class="active">History</a>
+            <button id="logoutButton">Logout</button>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section class="page-heading">
+            <div>
+                <p class="subtitle">YOUR ACTIVITY</p>
+                <h1>Analysis History</h1>
+                <p>View and manage your previous job scam analysis reports.</p>
+            </div>
+
+            <button id="refreshButton" class="refresh-button">
+                ↻ Refresh
+            </button>
+        </section>
+
+        <section class="stats-container">
+
+            <div class="stat-card">
+                <h3>Total Analyses</h3>
+                <p id="totalAnalyses">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>High Risk</h3>
+                <p id="highRisk">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Needs Verification</h3>
+                <p id="mediumRisk">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Low Risk</h3>
+                <p id="lowRisk">0</p>
+            </div>
+
+        </section>
+
+        <section class="history-section">
+
+            <div class="section-heading">
+                <h2>Previous Reports</h2>
+                <span id="reportCount">0 Reports</span>
+            </div>
+
+            <div id="message"></div>
+
+            <div id="historyContainer">
+
+                <div class="loading">
+                    Loading your analysis history...
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Scam Shield AI. Stay Safe. Stay Informed.</p>
+    </footer>
+
+    <script src="../js/history.js"></script>
+
+</body>
+</html>
