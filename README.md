@@ -59,6 +59,12 @@ The project uses a TF-IDF vectorization and Logistic Regression pipeline to clas
 - Legitimate
 - Suspicious
 - Fraudulent
+## Future Enhancements
+
+- Improve job scam detection accuracy.
+- Add more job and internship datasets.
+- Enhance user experience and dashboard design.
+- Improve AI-based risk assessment.
 
 The model provides risk predictions to support safer decision-making.
 
