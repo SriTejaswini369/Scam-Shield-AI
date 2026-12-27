@@ -2,7 +2,7 @@
 // API CONFIGURATION
 // ==========================================
 
-const API_URL = "http://127.0.0.1:5000/api";
+const API_URL = "https://scam-shield-ai-zdqz.onrender.com/api";
 
 const token = localStorage.getItem("token");
 
