@@ -32,7 +32,8 @@ CORS(
         r"/api/*": {
             "origins": [
                 "http://127.0.0.1:8080",
-                "http://localhost:8080"
+                "http://localhost:8080",
+                "https://scam-shield-ai-frontend.onrender.com"
             ]
         }
     }
