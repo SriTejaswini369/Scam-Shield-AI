@@ -96,3 +96,6 @@ Scam Shield AI/
 │   └── training/
 │
 └── README.md
+## Project Maintenance
+
+The project documentation is maintained to help users understand the system setup, features, and technologies.
