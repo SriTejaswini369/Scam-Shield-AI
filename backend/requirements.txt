@@ -6,3 +6,5 @@ PyJWT
 gunicorn
 joblib
 scikit-learn
+pypdf
+python-docx
