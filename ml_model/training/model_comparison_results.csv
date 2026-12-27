@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1 Score,Fraud Recall
+Logistic Regression,97.01,78.72,90.21,83.43,90.99
+Linear SVM,98.35,93.67,85.08,88.97,86.7
+Multinomial Naive Bayes,94.01,74.05,52.2,58.69,39.48
