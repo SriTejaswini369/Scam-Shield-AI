@@ -49,7 +49,58 @@ def file_too_large(error):
     return jsonify({
         "message": "File is too large. Maximum allowed size is 10 MB."
     }), 413
+# ==========================================
+# GLOBAL API ERROR HANDLERS
+# ==========================================
 
+@app.errorhandler(400)
+def handle_bad_request(error):
+    return jsonify({
+        "success": False,
+        "message": "Bad request. Please check your input."
+    }), 400
+
+
+@app.errorhandler(401)
+def handle_unauthorized(error):
+    return jsonify({
+        "success": False,
+        "message": "Authentication required. Please log in."
+    }), 401
+
+
+@app.errorhandler(403)
+def handle_forbidden(error):
+    return jsonify({
+        "success": False,
+        "message": "Access forbidden."
+    }), 403
+
+
+@app.errorhandler(404)
+def handle_not_found(error):
+    return jsonify({
+        "success": False,
+        "message": "The requested resource was not found."
+    }), 404
+
+
+@app.errorhandler(405)
+def handle_method_not_allowed(error):
+    return jsonify({
+        "success": False,
+        "message": "HTTP method not allowed."
+    }), 405
+
+
+@app.errorhandler(500)
+def handle_internal_error(error):
+    app.logger.error("Internal server error: %s", error)
+
+    return jsonify({
+        "success": False,
+        "message": "Internal server error. Please try again later."
+    }), 500
 
 # ==========================================
 # MONGODB CONNECTION
