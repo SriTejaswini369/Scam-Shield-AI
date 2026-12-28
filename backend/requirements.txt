@@ -3,3 +3,8 @@ Flask-Cors
 pymongo
 python-dotenv
 PyJWT
+gunicorn
+joblib
+scikit-learn
+pypdf
+python-docx

@@ -1,4 +1,4 @@
-const API_URL = "http://127.0.0.1:5000/api/auth";
+const API_URL = "https://scam-shield-ai-zdqz.onrender.com/api/auth";
 
 // Display messages
 function showMessage(message, color) {
